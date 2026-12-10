@@ -3,7 +3,7 @@
 - 🌱 My site: https://aera23.net/ :)
 - 💞️ Feel free to share/clone/make pull request
 - 📫 aera23@protonmail.com
-<img src="https://aera23.net/activate/analog.php" width="450" height="450">
+<iframe src="https://aera23.net/activate/analog.php" width="450" height="450"></iframe>
 
 <!---
 Aera23/Aera23 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
